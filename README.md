@@ -1,7 +1,7 @@
 # Decentralized EHR Auditing — Cybersecurity Research Prototype
 
 [![CI](https://github.com/bhavyasreeveerabathina1-lgtm/decentralized-ehr-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/bhavyasreeveerabathina1-lgtm/decentralized-ehr-audit/actions/workflows/ci.yml)
-[![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-22.13%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.37-363636?logo=solidity&logoColor=white)](./contracts/EHRAudit.sol)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -21,7 +21,7 @@ The project is framed as a cybersecurity and systems portfolio artifact because 
 
 ## Run the synthetic demo
 
-Requirements: Node.js 20+ and npm. No external node, wallet, database, or API account is needed for the synthetic demo; the Hardhat Network starts as a local child process.
+Requirements: Node.js 22.13+ (required by Hardhat 3.18) and npm. No external node, wallet, database, or API account is needed for the synthetic demo; the Hardhat Network starts as a local child process.
 
 ```bash
 npm ci
@@ -84,5 +84,5 @@ This prototype does not authenticate real patients or clinicians, protect plaint
 - `scripts/demo.js`, `scripts/benchmark.js` — synthetic walkthrough and aggregate-only comparison benchmark.
 - `test/` — cryptographic, API, data-import, and benchmark regression tests.
 - `docs/` — research method, aggregate result, architecture, report, threat model, and security notes.
-- `.github/workflows/ci.yml` — automated contract compilation and test verification on Node.js 20 and 22.
+- `.github/workflows/ci.yml` — automated contract compilation and test verification on Node.js 22 and 24.
 - `SECURITY.md` — prototype scope and responsible issue reporting guidelines.

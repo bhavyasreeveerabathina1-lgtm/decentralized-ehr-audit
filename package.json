@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Educational prototype for consent-controlled, auditable EHR record sharing with encrypted off-chain data.",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "start": "node src/cli-server.js",
