@@ -17,6 +17,8 @@ The benchmark prints and can save an aggregate-only JSON summary with determinis
 
 On the recorded 100-row run, both backends denied all 100 unauthorized reads, rejected all 100 tamper trials, and enforced all 100 revocations. End-to-end serial throughput was 2.320 records/s with the local EVM and 55.366 records/s with the in-process baseline; median create latency was 56.881 ms (95% bootstrap interval 51.539–60.976 ms) versus 2.771 ms (2.706–2.893 ms). This demonstrates the measured overhead of local contract transactions in this setup, not a general comparison with a production database or decentralized network.
 
+![Local EHR Audit Benchmark: Local EVM vs. In-Process Baseline](docs/results/benchmark-comparison.svg)
+
 The project is framed as a cybersecurity and systems portfolio artifact because [NYU Tandon's official M.S. in Computer Science page](https://engineering.nyu.edu/academics/programs/computer-science-ms) lists cybersecurity among selectable areas of study. That curricular fit is not an admissions prediction or guarantee; applicants should present their own work and results accurately.
 
 ## Run the synthetic demo

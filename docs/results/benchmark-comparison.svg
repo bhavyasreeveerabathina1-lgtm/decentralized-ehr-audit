@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 444" width="940" height="444" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="28" y="34" fill="#e6edf3" font-size="16" font-weight="600">Local EHR Audit Benchmark: EVM vs. In-Process Baseline</text>
+<text x="28" y="54" fill="#8b949e" font-size="12">Median operation latency (ms) with 95% bootstrap CI · 100 MIMIC-IV Demo v2.2 records · Node v24.19.0 (local Hardhat)</text>
+<rect x="28" y="70" width="12" height="10" rx="2" fill="#58a6ff"/>
+<text x="46" y="79" fill="#c9d1d9" font-size="11.5">Local EVM (Solidity + Hardhat)</text>
+<rect x="240" y="70" width="12" height="10" rx="2" fill="#3fb950"/>
+<text x="258" y="79" fill="#c9d1d9" font-size="11.5">In-process baseline (no chain)</text>
+<line x1="452" y1="75" x2="466" y2="75" stroke="#e6edf3" stroke-width="1.6"/>
+<text x="472" y="79" fill="#c9d1d9" font-size="11.5">95% bootstrap CI for median</text>
+<line x1="148.0" y1="90" x2="148.0" y2="366" stroke="#21262d" stroke-width="1"/>
+<text x="148.0" y="384" fill="#8b949e" font-size="11" text-anchor="middle">0 ms</text>
+<line x1="243.6" y1="90" x2="243.6" y2="366" stroke="#21262d" stroke-width="1"/>
+<text x="243.6" y="384" fill="#8b949e" font-size="11" text-anchor="middle">20 ms</text>
+<line x1="339.1" y1="90" x2="339.1" y2="366" stroke="#21262d" stroke-width="1"/>
+<text x="339.1" y="384" fill="#8b949e" font-size="11" text-anchor="middle">40 ms</text>
+<line x1="434.7" y1="90" x2="434.7" y2="366" stroke="#21262d" stroke-width="1"/>
+<text x="434.7" y="384" fill="#8b949e" font-size="11" text-anchor="middle">60 ms</text>
+<line x1="530.2" y1="90" x2="530.2" y2="366" stroke="#21262d" stroke-width="1"/>
+<text x="530.2" y="384" fill="#8b949e" font-size="11" text-anchor="middle">80 ms</text>
+<text x="136" y="113" fill="#c9d1d9" font-size="11.5" text-anchor="end">Create record</text>
+<rect x="148" y="99" width="271.8" height="10" rx="2" fill="#58a6ff"/>
+<line x1="394.2" y1="104" x2="439.3" y2="104" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="445.3" y="108" fill="#9ecbff" font-size="10">56.9</text>
+<rect x="148" y="111" width="13.2" height="10" rx="2" fill="#3fb950"/>
+<line x1="160.9" y1="116" x2="161.8" y2="116" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="167.8" y="120" fill="#7ee787" font-size="10">2.8</text>
+<text x="136" y="147" fill="#c9d1d9" font-size="11.5" text-anchor="end">Deny pre-grant</text>
+<rect x="148" y="133" width="123.7" height="10" rx="2" fill="#58a6ff"/>
+<line x1="270.9" y1="138" x2="272.4" y2="138" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="278.4" y="142" fill="#9ecbff" font-size="10">25.9</text>
+<rect x="148" y="145" width="8.3" height="10" rx="2" fill="#3fb950"/>
+<line x1="156.0" y1="150" x2="156.7" y2="150" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="162.7" y="154" fill="#7ee787" font-size="10">1.7</text>
+<text x="136" y="181" fill="#c9d1d9" font-size="11.5" text-anchor="end">Grant consent</text>
+<rect x="148" y="167" width="375.5" height="10" rx="2" fill="#58a6ff"/>
+<line x1="502.2" y1="172" x2="542.7" y2="172" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="548.7" y="176" fill="#9ecbff" font-size="10">78.6</text>
+<rect x="148" y="179" width="9.3" height="10" rx="2" fill="#3fb950"/>
+<line x1="157.0" y1="184" x2="157.8" y2="184" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="163.8" y="188" fill="#7ee787" font-size="10">1.9</text>
+<text x="136" y="215" fill="#c9d1d9" font-size="11.5" text-anchor="end">Verify integrity</text>
+<rect x="148" y="201" width="350.9" height="10" rx="2" fill="#58a6ff"/>
+<line x1="497.6" y1="206" x2="500.5" y2="206" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="506.5" y="210" fill="#9ecbff" font-size="10">73.4</text>
+<rect x="148" y="213" width="11.3" height="10" rx="2" fill="#3fb950"/>
+<line x1="159.2" y1="218" x2="159.7" y2="218" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="165.7" y="222" fill="#7ee787" font-size="10">2.4</text>
+<text x="136" y="249" fill="#c9d1d9" font-size="11.5" text-anchor="end">Authorized read</text>
+<rect x="148" y="235" width="320.0" height="10" rx="2" fill="#58a6ff"/>
+<line x1="448.2" y1="240" x2="490.6" y2="240" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="496.6" y="244" fill="#9ecbff" font-size="10">67.0</text>
+<rect x="148" y="247" width="11.3" height="10" rx="2" fill="#3fb950"/>
+<line x1="159.1" y1="252" x2="159.8" y2="252" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="165.8" y="256" fill="#7ee787" font-size="10">2.4</text>
+<text x="136" y="283" fill="#c9d1d9" font-size="11.5" text-anchor="end">Tamper reject</text>
+<rect x="148" y="269" width="125.9" height="10" rx="2" fill="#58a6ff"/>
+<line x1="273.0" y1="274" x2="274.7" y2="274" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="280.7" y="278" fill="#9ecbff" font-size="10">26.3</text>
+<rect x="148" y="281" width="10.3" height="10" rx="2" fill="#3fb950"/>
+<line x1="158.0" y1="286" x2="158.7" y2="286" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="164.7" y="290" fill="#7ee787" font-size="10">2.2</text>
+<text x="136" y="317" fill="#c9d1d9" font-size="11.5" text-anchor="end">Revoke consent</text>
+<rect x="148" y="303" width="291.6" height="10" rx="2" fill="#58a6ff"/>
+<line x1="438.3" y1="308" x2="441.0" y2="308" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="447.0" y="312" fill="#9ecbff" font-size="10">61.0</text>
+<rect x="148" y="315" width="8.4" height="10" rx="2" fill="#3fb950"/>
+<line x1="156.1" y1="320" x2="156.7" y2="320" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="162.7" y="324" fill="#7ee787" font-size="10">1.8</text>
+<text x="136" y="351" fill="#c9d1d9" font-size="11.5" text-anchor="end">Deny post-revoke</text>
+<rect x="148" y="337" width="124.6" height="10" rx="2" fill="#58a6ff"/>
+<line x1="271.4" y1="342" x2="273.4" y2="342" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="279.4" y="346" fill="#9ecbff" font-size="10">26.1</text>
+<rect x="148" y="349" width="8.0" height="10" rx="2" fill="#3fb950"/>
+<line x1="155.8" y1="354" x2="156.6" y2="354" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="162.6" y="358" fill="#7ee787" font-size="10">1.7</text>
+<rect x="634" y="98" width="278" height="76" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<rect x="634" y="98" width="4" height="76" rx="2" fill="#3fb950"/>
+<text x="648" y="118" fill="#8b949e" font-size="10.5" font-weight="600" letter-spacing="0.4">SECURITY OUTCOMES (BOTH)</text>
+<text x="648" y="140" fill="#e6edf3" font-size="16" font-weight="700">100 / 100</text>
+<text x="648" y="158" fill="#8b949e" font-size="11">Denied pre/post-revoke · Tamper rejected</text>
+<rect x="634" y="186" width="278" height="76" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<rect x="634" y="186" width="4" height="76" rx="2" fill="#58a6ff"/>
+<text x="648" y="206" fill="#8b949e" font-size="10.5" font-weight="600" letter-spacing="0.4">SERIAL THROUGHPUT</text>
+<text x="648" y="228" fill="#e6edf3" font-size="16" font-weight="700">2.320 vs 55.366</text>
+<text x="648" y="246" fill="#8b949e" font-size="11">records/s (local EVM vs. baseline)</text>
+<rect x="634" y="274" width="278" height="90" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<rect x="634" y="274" width="4" height="90" rx="2" fill="#d29922"/>
+<text x="648" y="294" fill="#8b949e" font-size="10.5" font-weight="600" letter-spacing="0.4">MEDIAN EVM GAS</text>
+<text x="648" y="316" fill="#e6edf3" font-size="16" font-weight="700">137,028 create</text>
+<text x="648" y="334" fill="#8b949e" font-size="11">51,667 grant · 30,611 verify</text>
+<text x="648" y="349" fill="#8b949e" font-size="11">29,029 revoke (local Hardhat)</text>
+<text x="28" y="424" fill="#6e7681" font-size="10.5">Local single-run educational evidence only (not production cost, clinical accuracy, or distributed consensus). Source: docs/results/mimic-iv-demo-2.2.json</text>
+</svg>
