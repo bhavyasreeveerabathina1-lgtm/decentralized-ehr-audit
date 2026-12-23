@@ -1,5 +1,10 @@
 # Decentralized EHR Auditing — Cybersecurity Research Prototype
 
+[![CI](https://github.com/bhavyasreeveerabathina1-lgtm/decentralized-ehr-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/bhavyasreeveerabathina1-lgtm/decentralized-ehr-audit/actions/workflows/ci.yml)
+[![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Solidity](https://img.shields.io/badge/Solidity-0.8.37-363636?logo=solidity&logoColor=white)](./contracts/EHRAudit.sol)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 This project studies a narrow system-security question: **on a local machine, what integrity, consent, latency, throughput, and storage behavior does a blockchain-backed EHR audit prototype show compared with the same application flow using an in-process metadata store?** It is an educational research artifact, not a clinical system, medical device, compliance certification, or production-ready EHR. It does not evaluate diagnosis, prediction, or clinical outcomes.
 
 The API and standard walkthrough accept fabricated data only. A separate benchmark can optionally process the public, de-identified [MIMIC-IV Clinical Database Demo, release 2.2](https://physionet.org/content/mimic-iv-demo/2.2/) locally, solely to exercise data-shaped records; it has an explicit opt-in not enabled by the normal server. The demo has 100 patients, excludes free-text notes, and is licensed under the **Open Data Commons Open Database License v1.0 (ODbL-1.0)**. No downloaded dataset or patient-level output belongs in this repository. See the [benchmark protocol and attribution](docs/benchmark-method.md).
@@ -79,3 +84,5 @@ This prototype does not authenticate real patients or clinicians, protect plaint
 - `scripts/demo.js`, `scripts/benchmark.js` — synthetic walkthrough and aggregate-only comparison benchmark.
 - `test/` — cryptographic, API, data-import, and benchmark regression tests.
 - `docs/` — research method, aggregate result, architecture, report, threat model, and security notes.
+- `.github/workflows/ci.yml` — automated contract compilation and test verification on Node.js 20 and 22.
+- `SECURITY.md` — prototype scope and responsible issue reporting guidelines.
